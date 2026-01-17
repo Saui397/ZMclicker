@@ -1,0 +1,184 @@
+[gd_scene load_steps=2 format=3 uid="uid://doytswf6yj7su"]
+
+[ext_resource type="Script" uid="uid://3hjy8ytl7h3l" path="res://game.gd" id="1_80nbo"]
+
+[node name="Game" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_80nbo")
+
+[node name="PanelInfo" type="VBoxContainer" parent="."]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 50.0
+
+[node name="LabelGold" type="Label" parent="PanelInfo"]
+layout_mode = 2
+
+[node name="LabelDNA" type="Label" parent="PanelInfo"]
+layout_mode = 2
+
+[node name="BtnBossFight" type="Button" parent="."]
+layout_mode = 0
+offset_left = 281.0
+offset_top = 128.0
+offset_right = 289.0
+offset_bottom = 136.0
+theme_override_colors/font_color = Color(0.54612666, 0.0013792468, 1.4439226e-07, 1)
+
+[node name="ZombieButton" type="Button" parent="."]
+layout_mode = 0
+offset_left = 460.0
+offset_top = 183.0
+offset_right = 660.0
+offset_bottom = 383.0
+
+[node name="LabelZombieLevel" type="Label" parent="ZombieButton"]
+layout_mode = 0
+offset_top = -105.0
+offset_right = 200.0
+offset_bottom = -82.0
+
+[node name="ProgressBar" type="ProgressBar" parent="ZombieButton"]
+layout_mode = 0
+offset_top = -55.0
+offset_right = 200.0
+offset_bottom = -28.0
+fill_mode = 1
+
+[node name="CPUParticles2D" type="CPUParticles2D" parent="ZombieButton"]
+position = Vector2(101, 88)
+emitting = false
+amount = 16
+one_shot = true
+explosiveness = 1.0
+spread = 180.0
+gravity = Vector2(0, 500)
+initial_velocity_min = 100.0
+initial_velocity_max = 200.0
+scale_amount_min = 5.0
+scale_amount_max = 10.0
+color = Color(0.5137255, 0.2, 0, 1)
+
+[node name="LabelBossTimer" type="Label" parent="ZombieButton"]
+layout_mode = 0
+offset_left = 55.0
+offset_top = 93.0
+offset_right = 95.0
+offset_bottom = 116.0
+
+[node name="TabContainer" type="TabContainer" parent="."]
+layout_mode = 0
+offset_top = 467.0
+offset_right = 1153.0
+offset_bottom = 647.0
+current_tab = 0
+
+[node name="Budynki" type="GridContainer" parent="TabContainer"]
+layout_mode = 2
+columns = 5
+metadata/_tab_index = 0
+
+[node name="BtnBank" type="Button" parent="TabContainer/Budynki"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="BtnLab" type="Button" parent="TabContainer/Budynki"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="BtnBarracks" type="Button" parent="TabContainer/Budynki"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="BtnManagement" type="Button" parent="TabContainer/Budynki"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="BtnTraining" type="Button" parent="TabContainer/Budynki"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="Jednostki" type="GridContainer" parent="TabContainer"]
+visible = false
+layout_mode = 2
+columns = 5
+metadata/_tab_index = 1
+
+[node name="BtnUnit1" type="Button" parent="TabContainer/Jednostki"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="BtnUnit2" type="Button" parent="TabContainer/Jednostki"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="BtnUnit3" type="Button" parent="TabContainer/Jednostki"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="BtnUnit4" type="Button" parent="TabContainer/Jednostki"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="BtnUnit5" type="Button" parent="TabContainer/Jednostki"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="Ulepszenia" type="GridContainer" parent="TabContainer"]
+visible = false
+layout_mode = 2
+columns = 10
+metadata/_tab_index = 2
+
+[node name="BtnClickUp1" type="Button" parent="TabContainer/Ulepszenia"]
+layout_mode = 2
+
+[node name="BtnU1Up1" type="Button" parent="TabContainer/Ulepszenia"]
+layout_mode = 2
+
+[node name="BtnClickBase" type="Button" parent="TabContainer/Ulepszenia"]
+layout_mode = 2
+
+[node name="BtnU1Lv25" type="Button" parent="TabContainer/Ulepszenia"]
+layout_mode = 2
+
+[node name="BtnU1Lv50" type="Button" parent="TabContainer/Ulepszenia"]
+layout_mode = 2
+
+[node name="BtnU2Lv25" type="Button" parent="TabContainer/Ulepszenia"]
+layout_mode = 2
+
+[node name="BtnU2Lv50" type="Button" parent="TabContainer/Ulepszenia"]
+layout_mode = 2
+
+[node name="BtnU3Lv25" type="Button" parent="TabContainer/Ulepszenia"]
+layout_mode = 2
+
+[node name="GameTimer" type="Timer" parent="."]
+autostart = true
+
+[node name="BtnReset" type="Button" parent="."]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -8.0
+offset_bottom = 8.0
+grow_horizontal = 0
+text = "Reset"
+metadata/_edit_use_anchors_ = true
